@@ -13,9 +13,9 @@
     "vue/dist/**/*"
   ],
   "scripts": {
-    "build": "tsup",
+    "build": "node init && tsup",
     "clean": "rm -rf dist && rm -rf react/dist && rm -rf svelte/dist && rm -rf vue/dist",
-    "dev": "tsup --watch",
+    "dev": "node init && tsup --watch",
     "lint": "eslint \"./**/*.ts*\"",
     "type-check": "tsc --noEmit",
     "prettier-check": "prettier --check \"./**/*.ts*\"",
