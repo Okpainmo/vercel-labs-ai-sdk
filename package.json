@@ -1,10 +1,10 @@
 {
   "private": true,
   "scripts": {
-    "build": "node init && turbo build",
+    "build": "node initiate && turbo build",
     "changeset": "changeset",
     "clean": "turbo clean",
-    "dev": "node init && turbo dev --no-cache --continue",
+    "dev": "node initiate && turbo dev --no-cache --continue",
     "lint": "turbo lint",
     "prepare": "husky install",
     "prettier-check": "prettier --check \"**/*.{js,ts,tsx,md,mdx}\"",

@@ -2,8 +2,8 @@
   "name": "nuxt-langchain",
   "private": true,
   "scripts": {
-    "build": "node init && nuxt build",
-    "dev": "node init && nuxt dev",
+    "build": "node initiate && nuxt build",
+    "dev": "node initiate && nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
